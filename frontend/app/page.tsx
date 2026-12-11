@@ -1,0 +1,17 @@
+import Link from "next/link";
+import LandingActions from "@/components/LandingActions";
+import ThemeToggle from "@/components/ThemeToggle";
+import "./landing.css";
+
+export default function Home() {
+  return <main className="landing">
+    <header className="landing-nav"><Link href="/" className="landing-brand"><span>M</span><strong>Master<span>One</span></strong></Link><nav aria-label="Điều hướng trang chủ"><a href="#quy-trinh">Quy trình</a><a href="#kiem-soat">Kiểm soát</a><ThemeToggle className="landing-theme-toggle" /><LandingActions compact /></nav></header>
+    <section className="landing-hero">
+      <div className="landing-copy"><p className="landing-eyebrow"><span /> QUẢN LÝ DỮ LIỆU KHÁCH HÀNG</p><h1>Một góc nhìn rõ ràng<br />cho mọi hồ sơ <em>khách hàng.</em></h1><p className="landing-lead">Tập hợp dữ liệu từ nhiều tệp CSV, đối chiếu các hồ sơ trùng lặp và chọn thông tin đại diện cho từng khách hàng.</p><LandingActions /><div className="landing-hero-note">Tải dữ liệu · Đối chiếu · Chọn thông tin · Xuất CSV</div></div>
+      <div className="landing-visual" aria-label="Minh họa các hồ sơ nguồn được đối chiếu và gộp"><div className="landing-visual-top"><span>MASTERONE / DỮ LIỆU KHÁCH HÀNG</span><span className="landing-live"><i /> KHÔNG GIAN LÀM VIỆC</span></div><div className="landing-visual-body"><div className="landing-source"><b>01</b><span>CRM</span><strong>Nguyễn Minh Anh</strong><small>Hồ sơ khách hàng</small></div><div className="landing-source"><b>02</b><span>ERP</span><strong>Nguyễn M. Anh</strong><small>Hồ sơ giao dịch</small></div><div className="landing-source"><b>03</b><span>BILL</span><strong>Nguyễn Minh Anh</strong><small>Hồ sơ thanh toán</small></div><div className="landing-visual-line" /><div className="landing-result"><span>ĐỐI CHIẾU CÓ KIỂM SOÁT</span><strong>Một khách hàng.<br />Thông tin được chọn rõ ràng.</strong><div><i /> Từng quyết định đều có thể xem lại</div></div></div><div className="landing-visual-bottom"><span>TẢI DỮ LIỆU → ĐỐI CHIẾU → HỒ SƠ ĐẠI DIỆN</span><span>● ● ●</span></div></div>
+    </section>
+    <section className="landing-section" id="quy-trinh"><div className="landing-section-head"><p>QUY TRÌNH</p><h2>Bốn bước để có danh sách khách hàng rõ ràng.</h2><span>Theo dõi dữ liệu từ lúc tải tệp lên đến khi xuất danh sách khách hàng.</span></div><div className="landing-steps"><article><b>01 / KIỂM TRA DỮ LIỆU</b><h3>Tải tệp và xem chất lượng hồ sơ</h3><p>Tải các tệp CSV, kiểm tra số hồ sơ và những thông tin còn thiếu hoặc cần xem lại.</p></article><article><b>02 / ĐỐI CHIẾU HỒ SƠ</b><h3>Kiểm tra các cặp có khả năng trùng</h3><p>Đặt hai hồ sơ cạnh nhau để so sánh, rồi quyết định gộp hoặc giữ riêng.</p></article><article><b>03 / CHỌN THÔNG TIN</b><h3>Chọn thông tin đại diện</h3><p>Mở từng nhóm khách hàng và chọn thông tin muốn giữ lại từ các hồ sơ nguồn.</p></article><article><b>04 / XUẤT DANH SÁCH</b><h3>Xem lại và xuất CSV</h3><p>Xem hồ sơ đại diện, chọn từng khách hàng hoặc tất cả để tải danh sách CSV.</p></article></div></section>
+    <section className="landing-control" id="kiem-soat"><div><p>KIỂM SOÁT & TRUY VẾT</p><h2>Dữ liệu cuối cùng có lời giải thích.</h2><span>Bạn giữ quyền quyết định gộp hồ sơ và chọn thông tin đại diện. Lịch sử thao tác giúp bạn xem lại những thay đổi đã thực hiện.</span></div><LandingActions /></section>
+    <footer className="landing-footer"><strong>MasterOne</strong><span>Quản lý dữ liệu khách hàng</span><span>© 2026 MasterOne</span></footer>
+  </main>;
+}

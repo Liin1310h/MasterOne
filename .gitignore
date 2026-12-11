@@ -1,0 +1,125 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables (only the *.example templates are tracked)
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# IDE and local tool state
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.impeccable/
+.superpowers/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (track loaders, never commit generated datasets)
+data/*
+!data/*.py
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+backend/data/export-artifacts/
+backend/data/upload-staging/
+
+# Locally generated datasets (keep benchmark code and reference data)
+/gemini_3_5_flash_lite/
+
+# Logs
+logs/
+*.log
+
+# Test coverage and tool caches
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+coverage/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+
+# Benchmark cache and generated results; preserve directory placeholders
+/benchmark/.cache/*
+!/benchmark/.cache/.gitkeep
+/benchmark/results/*
+!/benchmark/results/.gitkeep
+/benchmark/standalone/results/*
+!/benchmark/standalone/results/.gitkeep
+/benchmark/artifacts/
+
+# Generated audit reports, scratch copies, and evaluation output
+/artifacts/
+/eval/results/
+/out/
+/scratch/
+/perf_baseline.json
+sandbox/
+
+# Large media: keep videos outside git (Drive or Git LFS)
+*.mp4
+*.mov
+
+# Docker
+docker-compose.override.yml
+
+# Node (frontend)
+node_modules/
+.next/
+.nuxt/
+.npm-cache/
+.npm/
+.eslintcache
+frontend/test-results/
+frontend/playwright-report/
+*.tsbuildinfo
+/frontend/artifacts/
+
+# AI logs: tracked structure, ignored content
+.ai-log/*
+!.ai-log/.gitkeep
+
+# Local backup and temporary files
+*.bak
+*.tmp
+*.temp
+/.pytest-tmp*/
+/.tmp-review*/
+/backend/tmp*/
+
+# Local patch exports
+*.patch
+*.diff
+/backend/encoder/wheels/*.whl
+
+# Review branch: keep generated benchmark reports locally.
+/docs/benchmark/*.json

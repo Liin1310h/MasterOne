@@ -1,0 +1,14 @@
+{
+  "source": "benchmark\\datasets\\masterone_test",
+  "seed": 42,
+  "dev_ratio": 0.5,
+  "total_records": 4213,
+  "total_entities": 1200,
+  "dev_entities_count": 600,
+  "dev_records_count": 2100,
+  "dev_pairs_count": 506,
+  "test_entities_count": 600,
+  "test_records_count": 2113,
+  "test_pairs_count": 560,
+  "cross_split_labelled_pairs_dropped": 134
+}

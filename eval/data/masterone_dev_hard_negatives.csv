@@ -1,0 +1,301 @@
+id,entity_id,source_system,full_name,phone_number,email_address,raw_address,address_id,noise_type,difficulty,temporal_case
+HN_DEV_00001,HN_DEV_E00001,ERP,Nguyễn Ngọc Phúc,0966626997,hn00001@example.test,"38A Dương Bá Trạc, Phường Rạch Ông, Thành phố Hồ Chí Minh",ADDR000131,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00002,HN_DEV_E00002,CRM,Nguyễn Ngọc Thảo,0925878889,hn00002@example.test,"46/35 Đường Thạnh Lộc 15, Thạnh Lộc, Hồ Chí Minh",ADDR004587,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00003,HN_DEV_E00003,ERP,Đặng Minh Thảo,0920344352,hn00003@example.test,"44 Đường Nguyễn Gia Thiều, Phường Kinh Bắc, Bac Ninh",ADDR000191,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00004,HN_DEV_E00004,BILL,Phan Thanh Lan,0951191672,hn00004@example.test,"204 Đường Nguyễn Thị Minh Khai, Phường 6",ADDR001968,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00005,HN_DEV_E00005,BILL,Nguyễn Quỳnh An,0985223003,hn00005@example.test,"290 30/4, Xuân Khánh, Cần Thơ",ADDR004945,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00006,HN_DEV_E00006,CRM,Trần Thanh Dũng,0999802586,hn00006@example.test,"1145 Đường Quang Trung, Phường Quế Võ, Bac Ninh",ADDR005261,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00007,HN_DEV_E00007,ERP,Trần Minh Phúc,0932189813,hn00007@example.test,"139 Đường Hoàng Quốc Việt, Phường Vũ Ninh, Bac Ninh",ADDR000503,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00008,HN_DEV_E00008,ERP,Phan Đức Lan,0938244025,hn00008@example.test,"75 Đường Tô Hiệu, Hiệp Tân, Hồ Chí Minh",ADDR002584,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00009,HN_DEV_E00009,BILL,Phan Văn An,0985698006,hn00009@example.test,"8 Đường Trường Thi, Phường Trường Thi, Nghệ An",ADDR000074,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00010,HN_DEV_E00010,ERP,Phan Thị Chi,0950625880,hn00010@example.test,"20 Đường Khương Đình, Khương Đình",ADDR002879,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00011,HN_DEV_E00011,ERP,Đặng Quỳnh Nam,0990526993,hn00011@example.test,"274 Đường Bình Thới, 10",ADDR004217,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00012,HN_DEV_E00012,CRM,Lê Khánh Mai,0958266808,hn00012@example.test,"620 Hương Lộ 2, Bình Trị Đông",ADDR000983,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00013,HN_DEV_E00013,ERP,Võ Thị Long,0902810066,hn00013@example.test,"160 Đường Hai Bà Trưng, Phường Tiền Ninh Vệ, Bac Ninh",ADDR003997,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00014,HN_DEV_E00014,BILL,Lê Gia Dũng,0908563445,hn00014@example.test,"116 Phố Nguyễn Chánh, Yên Hòa, Hà Nội",ADDR004297,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00015,HN_DEV_E00015,CRM,Hoàng Gia Tú,0986631936,hn00015@example.test,"79 Phố Đinh Tiên Hoàng, Lý Thái Tổ, Hà Nội",ADDR001684,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00016,HN_DEV_E00016,ERP,Đặng Thanh Phúc,0919182582,hn00016@example.test,"2/2/63 Hẻm 2/2 Lê Thúc Hoạch, Phú Thọ Hòa, Hồ Chí Minh",ADDR001786,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00017,HN_DEV_E00017,ERP,Phạm Hữu Lan,0951578331,hn00017@example.test,"5 Phố Duy Tân, Dịch Vọng Hậu, Hà Nội",ADDR001921,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00018,HN_DEV_E00018,BILL,Hoàng Khánh Dũng,0956583585,hn00018@example.test,"466 Đường Âu Cơ, Phường Thuận Thành, Bac Ninh",ADDR003200,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00019,HN_DEV_E00019,ERP,Phan Minh Long,0932151659,hn00019@example.test,"290 30/4, Xuân Khánh, Cần Thơ",ADDR004945,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00020,HN_DEV_E00020,BILL,Trần Thanh Vy,0984355418,hn00020@example.test,"137-139 Đường Thái Phiên, 9",ADDR002049,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00021,HN_DEV_E00021,ERP,Đặng Ngọc Chi,0978836430,hn00021@example.test,"41 Đường Hoàng Sa, Thọ Quang, Đà Nẵng",ADDR003724,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00022,HN_DEV_E00022,CRM,Phạm Gia Long,0927004152,hn00022@example.test,"964/64 Hẻm 964 Hương lộ 2, Phường Bình Trị Đông A, Thành phố Hồ Chí Minh",ADDR000397,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00023,HN_DEV_E00023,CRM,Phan Quỳnh Thảo,0904837032,hn00023@example.test,"10 Đường Lý Thái Tông, Phường Kinh Bắc, Bac Ninh",ADDR001885,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00024,HN_DEV_E00024,ERP,Võ Minh Giang,0960025140,hn00024@example.test,"123 Đoàn Nguyễn Tuấn, Tân Quý Tây",ADDR002443,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00025,HN_DEV_E00025,BILL,Hoàng Ngọc Nam,0963129989,hn00025@example.test,"252/16 Đường Phan Anh, Hiệp Tân",ADDR005698,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00026,HN_DEV_E00026,BILL,Bùi Khánh Dũng,0901212299,hn00026@example.test,"01 Đường Raymondienne, Phường Tân Phú",ADDR004915,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00027,HN_DEV_E00027,ERP,Vũ Ngọc Chi,0975578202,hn00027@example.test,"1145 Đường Quang Trung, Phường Quế Võ, Bac Ninh",ADDR001523,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00028,HN_DEV_E00028,BILL,Trần Đức Chi,0943305388,hn00028@example.test,"379 Nguyễn Văn Cừ Nối dài, An Khánh, Cần Thơ",ADDR001316,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00029,HN_DEV_E00029,BILL,Nguyễn Đức Nam,0984160202,hn00029@example.test,"89 Đường Trần Phú, Phường Đông Ngàn, Bac Ninh",ADDR005609,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00030,HN_DEV_E00030,BILL,Vũ Đức Giang,0958933514,hn00030@example.test,"358/16 Hẻm 25/42 Thạnh Lộc 19, Phường An Phú Đông, Thành phố Hồ Chí Minh",ADDR001597,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00031,HN_DEV_E00031,BILL,Hoàng Văn Tú,0997444341,hn00031@example.test,"390 Hoàng Văn Thụ, Phường 4, Thành phố Hồ Chí Minh",ADDR004347,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00032,HN_DEV_E00032,CRM,Vũ Hữu Bình,0977613208,hn00032@example.test,"7 Đường Mỹ Đình, Mỹ Đình 2, Hà Nội",ADDR005921,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00033,HN_DEV_E00033,CRM,Đặng Khánh Vy,0968131721,hn00033@example.test,"19 Đông Du, Phường Bến Nghé",ADDR000841,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00034,HN_DEV_E00034,BILL,Phan Minh Mai,0992690784,hn00034@example.test,"114 Phố Lò Đúc, Bạch Đằng",ADDR005215,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00035,HN_DEV_E00035,ERP,Đặng Gia Phúc,0996967272,hn00035@example.test,"499 Đường Hàn Thuyên, Phường Võ Cường, Bac Ninh",ADDR005741,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00036,HN_DEV_E00036,CRM,Võ Thanh Thảo,0928853584,hn00036@example.test,"Tổ 4, Khối Thanh Tây Cửa Đại, Cẩm Châu, Quảng Nam",ADDR005257,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00037,HN_DEV_E00037,ERP,Võ Khánh Bình,0954937170,hn00037@example.test,"10A Đường Lê Thánh Tôn, Phường Bến Nghé, Thành phố Hồ Chí Minh",ADDR002665,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00038,HN_DEV_E00038,BILL,Đặng Gia Hà,0997058194,hn00038@example.test,"79/22 Âu Cơ, 14",ADDR003054,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00039,HN_DEV_E00039,BILL,Vũ Quỳnh Long,0990362321,hn00039@example.test,"13 Hẻm 40 Bùi Viện, Phường Phạm Ngũ Lão",ADDR001916,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00040,HN_DEV_E00040,ERP,Bùi Khánh Mai,0991036614,hn00040@example.test,"2C Đường Lê Quý Đôn, Phường 6",ADDR002611,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00041,HN_DEV_E00041,CRM,Võ Gia Giang,0998081657,hn00041@example.test,"1 Phố Đặng Thùy Trâm, Phường Cổ Nhuế 1, Hà Nội",ADDR003410,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00042,HN_DEV_E00042,BILL,Đặng Ngọc An,0990111209,hn00042@example.test,"K33/01/02A Đường Đông Giang, Phường An Hải",ADDR003056,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00043,HN_DEV_E00043,CRM,Phạm Khánh An,0932966641,hn00043@example.test,"962 Kha Vạn Cân, Phường Trường Thọ",ADDR005081,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00044,HN_DEV_E00044,ERP,Phan Thị Trang,0988207424,hn00044@example.test,"82 Đường Hùng Vương, Phường Bắc Giang, Bac Ninh",ADDR003701,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00045,HN_DEV_E00045,CRM,Lê Minh Mai,0929547120,hn00045@example.test,"Tổ 4, Khối Thanh Tây Cửa Đại, Cẩm Châu, Quảng Nam",ADDR000273,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00046,HN_DEV_E00046,ERP,Phạm Hữu Vy,0912705183,hn00046@example.test,"8 Đường Phạm Hùng, Mai Dịch, Hà Nội",ADDR001875,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00047,HN_DEV_E00047,ERP,Đặng Văn An,0955073537,hn00047@example.test,"39 Đường Nguyễn Đăng Đạo, Phường Suối Hoa, Bac Ninh",ADDR005286,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00048,HN_DEV_E00048,ERP,Võ Đức Dũng,0952756922,hn00048@example.test,"114 Phố Lò Đúc, Bạch Đằng",ADDR005215,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00049,HN_DEV_E00049,BILL,Nguyễn Minh Tú,0939595471,hn00049@example.test,"182 Đường Lê Hồng Phong, Phường Kinh Bắc, Bac Ninh",ADDR005178,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00050,HN_DEV_E00050,ERP,Võ Ngọc Thảo,0913290639,hn00050@example.test,"1 Đường Đại Cồ Việt, Bách Khoa, Hà Nội",ADDR000681,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00051,HN_DEV_E00051,BILL,Bùi Khánh Nam,0931035025,hn00051@example.test,"123 Đoàn Nguyễn Tuấn, Tân Quý Tây",ADDR002443,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00052,HN_DEV_E00052,ERP,Trần Minh Phúc,0931216088,hn00052@example.test,"147 Nguyễn Đình Chiểu, Mũi Né, Bình Thuận",ADDR001463,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00053,HN_DEV_E00053,CRM,Lê Thanh Thảo,0925767911,hn00053@example.test,"4 Đường Lý Thái Tổ, Phường Kinh Bắc, Bac Ninh",ADDR001823,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00054,HN_DEV_E00054,ERP,Phạm Thị Thảo,0994428633,hn00054@example.test,"16 Đường Lê Bôi, Phường 7, Hồ Chí Minh",ADDR003251,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00055,HN_DEV_E00055,BILL,Nguyễn Hữu Thảo,0993578609,hn00055@example.test,"290 30/4, Xuân Khánh, Cần Thơ",ADDR001207,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00056,HN_DEV_E00056,CRM,Lê Hữu Thảo,0972234619,hn00056@example.test,"6 Đường Tương Giang, Phường Tương Giang, Bac Ninh",ADDR003225,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00057,HN_DEV_E00057,ERP,Bùi Ngọc Vy,0955977503,hn00057@example.test,"7 Đường Trần Hưng Đạo, Phường Gia Bình, Bac Ninh",ADDR000771,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00058,HN_DEV_E00058,ERP,Trần Gia An,0977515841,hn00058@example.test,"225 Đường Lò Siêu, 8",ADDR002184,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00059,HN_DEV_E00059,BILL,Đặng Minh Bình,0914669495,hn00059@example.test,"4-6 Đường Trương Định, Phường 6",ADDR002069,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00060,HN_DEV_E00060,CRM,Hoàng Minh Tú,0933184160,hn00060@example.test,"26B Đường Hoàng Quốc Việt, Phường Thị Cầu, Bac Ninh",ADDR003347,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00061,HN_DEV_E00061,ERP,Bùi Minh Giang,0916869857,hn00061@example.test,"63 Vũ Tông Phan, An Phú",ADDR001911,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00062,HN_DEV_E00062,ERP,Vũ Thanh Vy,0957738425,hn00062@example.test,"98 Phố Dương Quảng Hàm, Phường Quan Hoa, Hà Nội",ADDR005231,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00063,HN_DEV_E00063,ERP,Lê Thị Chi,0966291718,hn00063@example.test,"59 Nguyễn Thị Minh Khai, Phường Bến Thành, Thành phố Hồ Chí Minh",ADDR001353,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00064,HN_DEV_E00064,CRM,Bùi Minh Lan,0973232747,hn00064@example.test,"39A Đường Võ Văn Kiệt, Phước Mỹ, Da Nang",ADDR005374,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00065,HN_DEV_E00065,CRM,Phạm Thị Long,0939092621,hn00065@example.test,"198 Nguyễn Phan Vinh, Cẩm An, Quảng Nam",ADDR003767,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00066,HN_DEV_E00066,BILL,Vũ Hữu Nam,0912609198,hn00066@example.test,"120 Lê Quyên, Phường 5, Hồ Chí Minh",ADDR005757,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00067,HN_DEV_E00067,BILL,Đặng Thanh Dũng,0995863132,hn00067@example.test,"2F Đường Phù Đổng Thiên Vương, Phường Suối Hoa, Bac Ninh",ADDR005305,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00068,HN_DEV_E00068,ERP,Bùi Văn Tú,0927129116,hn00068@example.test,"9 Thoại Ngọc Hầu, Cẩm Phô, Quảng Nam",ADDR004213,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00069,HN_DEV_E00069,CRM,Phan Khánh Bình,0996982769,hn00069@example.test,"B8/29 Hưng Nhơn, Tân Kiên",ADDR001451,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00070,HN_DEV_E00070,CRM,Hoàng Minh Dũng,0901925395,hn00070@example.test,"2F Đường Phù Đổng Thiên Vương, Phường Suối Hoa, Bac Ninh",ADDR005305,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00071,HN_DEV_E00071,ERP,Nguyễn Đức Chi,0926740836,hn00071@example.test,"1 Đường số 4, Tân Túc, Hồ Chí Minh",ADDR004570,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00072,HN_DEV_E00072,CRM,Vũ Gia Mai,0957447173,hn00072@example.test,"13 Đường Lý Thường Kiệt, Thị trấn Lim, Bac Ninh",ADDR000705,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00073,HN_DEV_E00073,ERP,Võ Gia Lan,0973558921,hn00073@example.test,"89 Đường Lý Thường Kiệt, Phường Thị Cầu, Bac Ninh",ADDR000977,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00074,HN_DEV_E00074,CRM,Nguyễn Thanh Trang,0988981074,hn00074@example.test,"41 Đường Hoàng Sa, Thọ Quang, Đà Nẵng",ADDR003724,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00075,HN_DEV_E00075,BILL,Lê Quỳnh Nam,0914962257,hn00075@example.test,"92 Phan Đăng Lưu, Phường 5, Hồ Chí Minh",ADDR001016,SAME_NAME_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00076,HN_DEV_E00076,ERP,Trần Gia Phúc,0347637424,hn00076@example.test,"140 Lê Trọng Tấn, Tây Thạnh",ADDR000839,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00077,HN_DEV_E00077,CRM,Bùi Khánh Phúc,8496.974.7668,hn00077@example.test,"504/58C Đường Kinh Dương Vương, An Lạc A",ADDR004515,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00078,HN_DEV_E00078,ERP,Lê Văn Tuấn,0977213701,hn00078@example.test,"5 Phố Duy Tân, Dịch Vọng Hậu, Hà Nội",ADDR001921,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00079,HN_DEV_E00079,BILL,Phạm Quỳnh Huy,84883578880,hn00079@example.test,"147 Nguyễn Đình Chiểu, Mũi Né, Bình Thuận",ADDR001463,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00080,HN_DEV_E00080,BILL,Đặng Ngọc Phúc,+84166 244 6350,hn00080@example.test,"193/6/30 Hẻm 193/6 Đường số 20, Phường 5, Thành phố Hồ Chí Minh",ADDR003593,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00081,HN_DEV_E00081,CRM,Nguyễn Ngọc Trang,+8498-556-2646,hn00081@example.test,"4 Đường Lý Thái Tổ, Phường Kinh Bắc, Bac Ninh",ADDR000577,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00082,HN_DEV_E00082,CRM,Vũ Thanh Phúc,8436-739-9854,hn00082@example.test,"896 Đường Thiên Đức, Phường Vạn An, Bac Ninh",ADDR000809,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00083,HN_DEV_E00083,BILL,Đặng Văn Huy,+8432.571.7010,hn00083@example.test,"213 Đường Ngô Gia Tự, Phường Kinh Bắc, Bac Ninh",ADDR001733,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00084,HN_DEV_E00084,ERP,Phan Đức Ngọc,0084168-271-5596,hn00084@example.test,"101 Thảo Điền, phường Thảo Điền",ADDR003627,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00085,HN_DEV_E00085,CRM,Nguyễn Thị Hà,00841214667686,hn00085@example.test,"56 Đường Nguyễn Văn Thạnh, Long Thạnh Mỹ",ADDR002737,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00086,HN_DEV_E00086,CRM,Trần Hữu Phúc,+8489 795 4184,hn00086@example.test,"84A Phố Nguyễn Thanh Bình, Vạn Phúc, Hà Nội",ADDR000879,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00087,HN_DEV_E00087,CRM,Lê Ngọc Khoa,0084943440241,hn00087@example.test,"80 Đường Nguyễn Đăng Đạo, Thị trấn Lim, Bac Ninh",ADDR002581,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00088,HN_DEV_E00088,ERP,Võ Gia Lan,+84126 340 8452,hn00088@example.test,"19 Phạm Đình Hổ, Phạm Đình Hổ, Hà Nội",ADDR004851,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00089,HN_DEV_E00089,BILL,Hoàng Thanh Lan,00841625708978,hn00089@example.test,"66 Phố Tràng Tiền, Tràng Tiền",ADDR004005,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00090,HN_DEV_E00090,CRM,Trần Khánh Lan,84168.703.1564,hn00090@example.test,"175 Phố Tây Sơn, Trung Liệt, Hà Nội",ADDR001899,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00091,HN_DEV_E00091,BILL,Bùi Khánh Phúc,038.132.5868,hn00091@example.test,"2 Đường Số 31, Phường Tân Phong, Thành phố Hồ Chí Minh",ADDR002315,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00092,HN_DEV_E00092,CRM,Vũ Gia Minh,8485-664-3533,hn00092@example.test,"2 Vĩnh Khánh, Phường 9, Thành phố Hồ Chí Minh",ADDR001850,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00093,HN_DEV_E00093,ERP,Nguyễn Quỳnh Lan,+841666623566,hn00093@example.test,"Tổ 4, Khối Thanh Tây Cửa Đại, Cẩm Châu, Quảng Nam",ADDR005257,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00094,HN_DEV_E00094,CRM,Bùi Đức Vy,84127.702.7548,hn00094@example.test,"716 Tân Kỳ Tân Quý, Bình Hưng Hòa, Hồ Chí Minh",ADDR003035,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00095,HN_DEV_E00095,BILL,Đặng Quỳnh Minh,8436-524-1870,hn00095@example.test,"36 Đường Nguyễn Phong Sắc, Nghĩa Tân",ADDR001673,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00096,HN_DEV_E00096,BILL,Bùi Minh Lan,008489 172 5608,hn00096@example.test,"4 Đường Phù Đổng Thiên Vương, Phường Kinh Bắc, Bac Ninh",ADDR005775,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00097,HN_DEV_E00097,BILL,Lê Gia Minh,0855499181,hn00097@example.test,"13/1 Khởi Nghĩa Bắc Sơn, 10",ADDR002841,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00098,HN_DEV_E00098,ERP,Đặng Thị Khoa,0983788790,hn00098@example.test,"269 Phố Chùa Bộc, Trung Liệt",ADDR000353,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00099,HN_DEV_E00099,ERP,Võ Đức Thảo,+84563250072,hn00099@example.test,"78 Đường Thạch Lam, Phú Thạnh",ADDR004831,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00100,HN_DEV_E00100,ERP,Phan Minh Hà,008456.807.2856,hn00100@example.test,"5 Phố Duy Tân, Dịch Vọng Hậu, Hà Nội",ADDR003167,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00101,HN_DEV_E00101,CRM,Đặng Khánh Trang,841221896149,hn00101@example.test,"3 Phố Tôn Thất Tùng, Phường Võ Cường, Bac Ninh",ADDR000114,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00102,HN_DEV_E00102,CRM,Võ Khánh Phúc,+84120.922.1111,hn00102@example.test,"2 Ngõ 320 Khương Đình, Hạ Đình, Hà Nội",ADDR003311,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00103,HN_DEV_E00103,CRM,Trần Khánh Minh,+84962782964,hn00103@example.test,"21a/2 Đặng Thái Thân, Phường 3, Lâm Đồng",ADDR002499,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00104,HN_DEV_E00104,BILL,Nguyễn Gia Lan,090.387.5786,hn00104@example.test,"4B Nguyễn Lương Bằng, 2, Lam Dong",ADDR002637,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00105,HN_DEV_E00105,CRM,Phan Gia Phúc,070-770-8695,hn00105@example.test,"3 Lê Lợi, Phường 4, Hồ Chí Minh",ADDR000848,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00106,HN_DEV_E00106,CRM,Nguyễn Ngọc Phúc,084 397 8846,hn00106@example.test,"32 Đường Trần Quốc Thảo, Phường 7",ADDR000377,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00107,HN_DEV_E00107,ERP,Nguyễn Khánh Minh,841252196845,hn00107@example.test,"6 Phố Yên Bái 1, Phường Hai Bà Trưng, Hà Nội",ADDR004698,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00108,HN_DEV_E00108,ERP,Phạm Đức Phúc,008489 326 2120,hn00108@example.test,"1 Đường Gia Long, Trảng Bàng, Tây Ninh",ADDR001423,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00109,HN_DEV_E00109,BILL,Võ Hữu Hà,0084966968212,hn00109@example.test,"942 Nguyễn Duy, Phường 12",ADDR001891,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00110,HN_DEV_E00110,ERP,Đặng Thanh Ngọc,0084582612649,hn00110@example.test,"1 Công trường Công xã Paris, Bến Nghé",ADDR003614,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00111,HN_DEV_E00111,CRM,Võ Ngọc Tuấn,0120.668.7031,hn00111@example.test,"8/27 Hà Nội, Phú Nhuận",ADDR002991,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00112,HN_DEV_E00112,ERP,Đặng Minh Phúc,00841887550089,hn00112@example.test,"39A Đường Võ Văn Kiệt, Phước Mỹ, Da Nang",ADDR005374,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00113,HN_DEV_E00113,CRM,Phạm Minh Thảo,+8496.962.4980,hn00113@example.test,"170 Ngõ Xã Đàn 2, Nam Đồng, Hà Nội",ADDR003363,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00114,HN_DEV_E00114,BILL,Bùi Gia Tuấn,008434.459.6528,hn00114@example.test,"36 Đường Xuân Thủy, Dịch Vọng Hậu, Hà Nội",ADDR000455,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00115,HN_DEV_E00115,CRM,Phạm Thanh Thảo,082.311.1659,hn00115@example.test,"261 Núi Ngọc, Thị trấn Cát Bà, Hải Phòng",ADDR001404,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00116,HN_DEV_E00116,BILL,Vũ Văn Quân,8497.669.8853,hn00116@example.test,"35 Đường Phúc Sơn, Phường Vũ Ninh, Bac Ninh",ADDR004130,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00117,HN_DEV_E00117,BILL,Trần Gia Vy,+8488.814.0224,hn00117@example.test,"2 Đường số 8, Tân Túc, Hồ Chí Minh",ADDR002039,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00118,HN_DEV_E00118,BILL,Nguyễn Khánh Huy,8436 802 1326,hn00118@example.test,"116 Phố Nguyễn Chánh, Yên Hòa, Hà Nội",ADDR004297,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00119,HN_DEV_E00119,CRM,Bùi Thanh Ngọc,841232703887,hn00119@example.test,"15 Phố Ngô Quyền, Tràng Tiền, Hà Nội",ADDR000216,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00120,HN_DEV_E00120,ERP,Bùi Quỳnh Ngọc,078.785.5027,hn00120@example.test,"34 Đường Lý Thái Tổ, Phường Tiền Ninh Vệ, Bắc Ninh",ADDR004276,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00121,HN_DEV_E00121,ERP,Nguyễn Quỳnh Hà,8479 619 6166,hn00121@example.test,"1 Đường Nguyễn Bỉnh Khiêm, Thị trấn Chờ, Bac Ninh",ADDR000657,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00122,HN_DEV_E00122,CRM,Phạm Văn Thảo,039 715 4139,hn00122@example.test,"129-133 Hàm Nghi, Phường Nguyễn Thái Bình",ADDR005324,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00123,HN_DEV_E00123,ERP,Nguyễn Quỳnh Thảo,84852458285,hn00123@example.test,"30 Nguyễn Huệ, Phường Lê Lợi, Bình Định",ADDR002458,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00124,HN_DEV_E00124,BILL,Lê Thanh Lan,84364596302,hn00124@example.test,"9 Lê Nin, Hưng Phúc, Nghệ An",ADDR005001,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00125,HN_DEV_E00125,BILL,Trần Gia Tuấn,0123 447 7743,hn00125@example.test,"16D Phố Phùng Hưng, Hàng Mã",ADDR000440,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00126,HN_DEV_E00126,ERP,Phan Quỳnh Huy,8439.246.2075,hn00126@example.test,"429 Đường Ngô Gia Tự, Phường Tiền Ninh Vệ, Bac Ninh",ADDR005868,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00127,HN_DEV_E00127,CRM,Bùi Minh Quân,841645471408,hn00127@example.test,"Lô C1-30 Đường Khúc Thừa Dụ, Cam An, Quang Nam",ADDR003975,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00128,HN_DEV_E00128,BILL,Vũ Thanh Quân,+841229997173,hn00128@example.test,"1 Phố Đặng Thùy Trâm, Phường Cổ Nhuế 1, Hà Nội",ADDR003410,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00129,HN_DEV_E00129,BILL,Hoàng Hữu Huy,0919007298,hn00129@example.test,"2 Đường số 8, Tân Túc, Hồ Chí Minh",ADDR003285,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00130,HN_DEV_E00130,ERP,Lê Hữu Quân,01255237741,hn00130@example.test,"962 Kha Vạn Cân, Phường Trường Thọ",ADDR005081,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00131,HN_DEV_E00131,BILL,Lê Thị Lan,84332545281,hn00131@example.test,"322 Nguyễn Trọng Tuyển, Phường 1, Hồ Chí Minh",ADDR004741,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00132,HN_DEV_E00132,ERP,Phạm Ngọc Vy,84165 928 8479,hn00132@example.test,"225 Đường Lò Siêu, 8",ADDR002184,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00133,HN_DEV_E00133,CRM,Vũ Đức Quân,093.439.8553,hn00133@example.test,"468 Đường Âu Cơ, Phường Hồ, Bac Ninh",ADDR000430,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00134,HN_DEV_E00134,CRM,Nguyễn Ngọc Hà,+84851321965,hn00134@example.test,"250 Đường Lạc Long Quân, 10",ADDR001178,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00135,HN_DEV_E00135,CRM,Vũ Thị Quân,0188.110.0233,hn00135@example.test,"137 Quốc lộ 13 cũ, Phường Hiệp Bình Phước, Thành phố Hồ Chí Minh",ADDR001150,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00136,HN_DEV_E00136,ERP,Nguyễn Thanh Khoa,+8492 564 5626,hn00136@example.test,"160 Đường Hai Bà Trưng, Phường Tiền Ninh Vệ, Bac Ninh",ADDR003997,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00137,HN_DEV_E00137,ERP,Đặng Văn Minh,033.306.0129,hn00137@example.test,"24 Đường Số 3, An Bình, Bình Dương",ADDR002534,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00138,HN_DEV_E00138,CRM,Nguyễn Gia Ngọc,0945467505,hn00138@example.test,"289A Bình Đông, Phường 14",ADDR002838,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00139,HN_DEV_E00139,ERP,Bùi Khánh Vy,086 241 4787,hn00139@example.test,"379 Nguyễn Văn Cừ Nối dài, An Khánh, Cần Thơ",ADDR001316,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00140,HN_DEV_E00140,CRM,Lê Khánh Vy,+8490.971.2202,hn00140@example.test,"193/6/30 Hẻm 193/6 Đường số 20, Phường 5, Thành phố Hồ Chí Minh",ADDR001101,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00141,HN_DEV_E00141,ERP,Phan Quỳnh Hà,84128.937.5475,hn00141@example.test,"25 Đường Thiên Đức, Phường Kinh Bắc, Bac Ninh",ADDR004468,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00142,HN_DEV_E00142,CRM,Phan Văn Thảo,+84594018215,hn00142@example.test,"6 Hà Huy Giáp, Phường 6",ADDR004928,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00143,HN_DEV_E00143,ERP,Nguyễn Thị Ngọc,+8498 682 9686,hn00143@example.test,"260 Thụy Khuê, Thụy Khuê, Hà Nội",ADDR000737,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00144,HN_DEV_E00144,BILL,Trần Ngọc Thảo,+8486 126 2403,hn00144@example.test,"66 Phố Nguyễn Nhân Dư, Phường Phương Liễu, Bac Ninh",ADDR004580,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00145,HN_DEV_E00145,ERP,Vũ Ngọc Minh,008433.875.7793,hn00145@example.test,"34 Đường Kênh Nam, Phường Hạp Lĩnh, Bắc Ninh",ADDR004390,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00146,HN_DEV_E00146,BILL,Phạm Thanh Phúc,84126.252.5540,hn00146@example.test,"479 Đường Vĩnh Viễn, 7",ADDR003603,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00147,HN_DEV_E00147,CRM,Đặng Khánh Hà,+8484.347.2030,hn00147@example.test,"7 Đường Lý Thái Tổ, Phường Kinh Bắc, Bac Ninh",ADDR000313,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00148,HN_DEV_E00148,ERP,Phạm Hữu Ngọc,00841265321060,hn00148@example.test,"15 Đường Nguyễn Quốc Ích, Phường Phong Khê, Bac Ninh",ADDR001683,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00149,HN_DEV_E00149,CRM,Lê Thị Quân,0162.253.7362,hn00149@example.test,"322 Nguyễn Trọng Tuyển, Phường 1, Hồ Chí Minh",ADDR004741,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00150,HN_DEV_E00150,CRM,Nguyễn Gia Huy,0325962386,hn00150@example.test,"395 Đường Ngô Gia Tự, Phường Kinh Bắc, Bac Ninh",ADDR004037,FAMILY_SHARED_CONTACT,hard_negative,NEW_ADMIN
+HN_DEV_00151,HN_DEV_E00151,ERP,Phạm Hữu Mai,0930977017,hn00151@example.test,"79 Phố Đinh Tiên Hoàng, Lý Thái Tổ, Hà Nội",ADDR001684,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00152,HN_DEV_E00152,BILL,Hoàng Khánh Giang,0921159431,hn00152@example.test,"Lô A2 Đường Trần Đăng Ninh, Phường Hòa Cường Nam",ADDR003905,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00153,HN_DEV_E00153,CRM,Trần Thanh Bình,0916978301,hn00153@example.test,"466 Đường Âu Cơ, Phường Thuận Thành, Bac Ninh",ADDR003200,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00154,HN_DEV_E00154,CRM,Đặng Quỳnh Thảo,0956448676,hn00154@example.test,"6 Phố Thái Phiên, Lê Đại Hành, Hà Nội",ADDR002274,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00155,HN_DEV_E00155,CRM,Phan Minh Vy,0984329076,hn00155@example.test,"8 Đường Lý Thái Tông, Phường Suối Hoa, Bac Ninh",ADDR002767,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00156,HN_DEV_E00156,BILL,Phan Ngọc Phúc,0929489765,hn00156@example.test,"147 Phố Giảng Võ, Cát Linh",ADDR001987,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00157,HN_DEV_E00157,ERP,Vũ Quỳnh Phúc,0965643844,hn00157@example.test,"4-6 Đường Trương Định, Phường 6",ADDR002069,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00158,HN_DEV_E00158,BILL,Võ Quỳnh Lan,0935672092,hn00158@example.test,"12 Phố Ngô Quyền, Tràng Tiền, Hà Nội",ADDR004271,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00159,HN_DEV_E00159,ERP,Phạm Văn Vy,0946436524,hn00159@example.test,"10A Phạm Ngọc Thạch, Phường 6",ADDR005723,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00160,HN_DEV_E00160,CRM,Võ Thị Phúc,0964699672,hn00160@example.test,"13 Đường Lý Thường Kiệt, Thị trấn Lim, Bac Ninh",ADDR001951,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00161,HN_DEV_E00161,CRM,Lê Văn An,0969712083,hn00161@example.test,"7 Đường Mỹ Đình, Mỹ Đình 2, Hà Nội",ADDR005921,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00162,HN_DEV_E00162,BILL,Hoàng Gia Dũng,0949309130,hn00162@example.test,"1 Đường Lê Quang Định, Phường 14",ADDR003646,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00163,HN_DEV_E00163,CRM,Trần Gia Bình,0930476932,hn00163@example.test,"5 Đường Thái Văn Lung, Phường Bến Nghé",ADDR003239,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00164,HN_DEV_E00164,CRM,Đặng Gia Bình,0921812217,hn00164@example.test,"144 Đường Nguyễn Văn Cừ, Phường Gia Bình, Bac Ninh",ADDR000254,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00165,HN_DEV_E00165,ERP,Hoàng Văn Thảo,0919805896,hn00165@example.test,"170A Khu dân cư Thới Nhựt, An Khánh, Cần Thơ",ADDR005125,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00166,HN_DEV_E00166,CRM,Trần Thị An,0982470782,hn00166@example.test,"360 Phố Kim Mã, P. Giảng Võ, TP. Hà Nội",ADDR005939,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00167,HN_DEV_E00167,CRM,Đặng Hữu Long,0917717959,hn00167@example.test,"98 Phố Dương Quảng Hàm, Phường Quan Hoa, Hà Nội",ADDR001493,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00168,HN_DEV_E00168,BILL,Võ Văn Long,0984165235,hn00168@example.test,"8 Đường Lý Thái Tổ, Phường Kinh Bắc, Bac Ninh",ADDR004331,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00169,HN_DEV_E00169,CRM,Phạm Văn Long,0978947515,hn00169@example.test,"140-142 Nguyễn Văn Cừ Nối dài, An Khánh, Cần Thơ",ADDR001324,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00170,HN_DEV_E00170,BILL,Trần Khánh Lan,0980036205,hn00170@example.test,"450 Trường Chinh, Phường 13",ADDR001300,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00171,HN_DEV_E00171,CRM,Nguyễn Ngọc Long,0985179481,hn00171@example.test,"80 Đường Huyền Quang, Phường Tiền Ninh Vệ, Bac Ninh",ADDR001378,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00172,HN_DEV_E00172,BILL,Bùi Quỳnh Mai,0958767072,hn00172@example.test,"50 Phố Lưu Quang Vũ, Trung Hòa, Hà Nội",ADDR001675,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00173,HN_DEV_E00173,ERP,Nguyễn Khánh Bình,0965471379,hn00173@example.test,"7B Đường Tân Phú, Phường Tân Phú",ADDR003298,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00174,HN_DEV_E00174,CRM,Phan Minh Phúc,0998515310,hn00174@example.test,"204 Đường Nguyễn Thị Minh Khai, Phường 6",ADDR001968,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00175,HN_DEV_E00175,CRM,Đặng Đức An,0907728742,hn00175@example.test,"391-393 Đường Ngô Gia Tự, Phường Kinh Bắc, Bac Ninh",ADDR003033,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00176,HN_DEV_E00176,BILL,Trần Minh Bình,0971957359,hn00176@example.test,"1999 Nguyễn Tất Thành, Thanh Khê",ADDR000159,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00177,HN_DEV_E00177,BILL,Nguyễn Minh Long,0982229741,hn00177@example.test,"2/2D Đường Lò Siêu, Phường 16, Hồ Chí Minh",ADDR004358,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00178,HN_DEV_E00178,CRM,Võ Gia Long,0964471805,hn00178@example.test,"B8/29 Hưng Nhơn, Tân Kiên",ADDR001451,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00179,HN_DEV_E00179,CRM,Nguyễn Khánh Tú,0905117033,hn00179@example.test,"144 Đường Xuân Thủy, Phường Dịch Vọng Hậu, Hà Nội",ADDR005697,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00180,HN_DEV_E00180,CRM,Phan Gia Thảo,0940678189,hn00180@example.test,"46/17 Thạnh Lộc 15, Thạnh Lộc, Hồ Chí Minh",ADDR005248,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00181,HN_DEV_E00181,ERP,Nguyễn Minh Chi,0963306500,hn00181@example.test,"135 Hoàng Như Tiếp, Bồ Đề",ADDR000357,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00182,HN_DEV_E00182,CRM,Bùi Văn Long,0901808689,hn00182@example.test,"80 Đường Nguyễn Đăng Đạo, Thị trấn Lim, Bac Ninh",ADDR001335,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00183,HN_DEV_E00183,BILL,Võ Gia Bình,0939637601,hn00183@example.test,"16 Đường Lê Bôi, Phường 7, Hồ Chí Minh",ADDR003251,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00184,HN_DEV_E00184,ERP,Bùi Văn Trang,0931319685,hn00184@example.test,"89 Đường Cao Lỗ Vương, Phường Kinh Bắc, Bac Ninh",ADDR005336,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00185,HN_DEV_E00185,BILL,Vũ Hữu Tú,0932974233,hn00185@example.test,"2A Phố Hồ Xuân Hương, Nguyễn Du, Hà Nội",ADDR005690,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00186,HN_DEV_E00186,ERP,Trần Quỳnh Nam,0929811259,hn00186@example.test,"8 Đường Huyền Quang, Phường Gia Bình, Bac Ninh",ADDR001859,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00187,HN_DEV_E00187,CRM,Hoàng Ngọc Dũng,0963346009,hn00187@example.test,"318 Đường Minh Phụng, Phường 2, Hồ Chí Minh",ADDR000585,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00188,HN_DEV_E00188,CRM,Đặng Khánh Vy,0925058124,hn00188@example.test,"46 Đường Lý Tế Xuyên, Phường Linh Đông, Thành phố Hồ Chí Minh",ADDR002913,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00189,HN_DEV_E00189,BILL,Hoàng Thị Giang,0948377241,hn00189@example.test,"4/2 Phan Châu Trinh, Phường 12, Hồ Chí Minh",ADDR000745,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00190,HN_DEV_E00190,ERP,Hoàng Thị Thảo,0947205293,hn00190@example.test,"11A Đường Lý Thái Tổ, Phường Kinh Bắc, Bac Ninh",ADDR005146,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00191,HN_DEV_E00191,CRM,Trần Khánh An,0930235513,hn00191@example.test,"99 Đường Trần Văn Kiểu, Phường 10, Hồ Chí Minh",ADDR003099,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00192,HN_DEV_E00192,ERP,Đặng Ngọc Chi,0967647868,hn00192@example.test,"25 Đường Kinh Dương Vương, Phường Vũ Ninh, Bac Ninh",ADDR003394,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00193,HN_DEV_E00193,CRM,Vũ Minh Dũng,0934996354,hn00193@example.test,"NA Đường T, Thị trấn Trâu Quỳ, Hà Nội",ADDR000570,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00194,HN_DEV_E00194,ERP,Võ Khánh An,0922696564,hn00194@example.test,"7 Đường Thành Cổ, Phường Kinh Bắc, Bac Ninh",ADDR000111,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00195,HN_DEV_E00195,ERP,Lê Gia Bình,0905931817,hn00195@example.test,"68 Phố Dương Đình Nghệ, Yên Hòa, Hà Nội",ADDR000241,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00196,HN_DEV_E00196,BILL,Bùi Ngọc Trang,0944451482,hn00196@example.test,"910 Đường Quang Trung, Phường Phố Mới, Bac Ninh",ADDR005396,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00197,HN_DEV_E00197,ERP,Lê Gia Bình,0936261626,hn00197@example.test,"129 Đường Nguyễn Phong Sắc, Dịch Vọng Hậu",ADDR003241,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00198,HN_DEV_E00198,CRM,Trần Quỳnh Long,0984055418,hn00198@example.test,"26-LK9 Đường Võ Cường 3, Phường Võ Cường, Bắc Ninh",ADDR001459,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00199,HN_DEV_E00199,ERP,Trần Ngọc Lan,0960949126,hn00199@example.test,"180A Ba Tháng Hai, Hậu Nghĩa, Long An",ADDR001179,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00200,HN_DEV_E00200,ERP,Lê Gia An,0955034244,hn00200@example.test,"225 Nguyễn Thị Kiểu, Phường Hiệp Thành, Thành phố Hồ Chí Minh",ADDR003041,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00201,HN_DEV_E00201,BILL,Võ Gia Trang,0952098241,hn00201@example.test,"F76 KQH Phạm Hồng Thái, Phường 10, Lâm Đồng",ADDR005451,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00202,HN_DEV_E00202,ERP,Võ Thị Hà,0974934216,hn00202@example.test,"26-LK9 Đường Võ Cường 3, Phường Võ Cường, Bắc Ninh",ADDR003951,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00203,HN_DEV_E00203,BILL,Hoàng Minh Trang,0946402768,hn00203@example.test,"15 Thanh Đa, Phường 27, Hồ Chí Minh",ADDR002365,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00204,HN_DEV_E00204,BILL,Nguyễn Thanh Dũng,0902219839,hn00204@example.test,"D14/410A Ấp 41, Đa Phước",ADDR000597,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00205,HN_DEV_E00205,BILL,Đặng Minh Mai,0904716360,hn00205@example.test,"58 Nguyễn Thị Nghĩa, Phường 2, Lâm Đồng",ADDR001574,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00206,HN_DEV_E00206,ERP,Lê Quỳnh Thảo,0930404833,hn00206@example.test,"1145 Đường Quang Trung, Phường Quế Võ, Bac Ninh",ADDR005261,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00207,HN_DEV_E00207,CRM,Phạm Quỳnh Long,0909330063,hn00207@example.test,"9 Đường Hàm Long, Phường Nam Sơn, Bac Ninh",ADDR001464,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00208,HN_DEV_E00208,ERP,Nguyễn Minh Nam,0908758284,hn00208@example.test,"58 Ngõ 7 Đường Đông Ngạc, Đông Ngạc",ADDR004758,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00209,HN_DEV_E00209,ERP,Phan Quỳnh Long,0969141707,hn00209@example.test,"5 Đường 30 Tháng 4, Phường Trung Dũng, Tỉnh Đồng Nai",ADDR001468,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00210,HN_DEV_E00210,ERP,Nguyễn Khánh Nam,0959569294,hn00210@example.test,"94 Phan Đăng Lưu, Phường 5, Hồ Chí Minh",ADDR001897,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00211,HN_DEV_E00211,BILL,Hoàng Thị Phúc,0954120874,hn00211@example.test,"290 30/4, Xuân Khánh, Cần Thơ",ADDR004945,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00212,HN_DEV_E00212,BILL,Võ Thanh Lan,0957747488,hn00212@example.test,"15 Đường Lê Thái Tổ, Phường Võ Cường, Bac Ninh",ADDR004211,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00213,HN_DEV_E00213,CRM,Võ Minh Dũng,0992368721,hn00213@example.test,"10 Đường Lý Thái Tổ, Phường Từ Sơn, Bac Ninh",ADDR000571,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00214,HN_DEV_E00214,BILL,Phạm Khánh Dũng,0902607912,hn00214@example.test,"C51B1 Hẻm 212 B, Nguyễn Cư Trinh",ADDR000704,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00215,HN_DEV_E00215,ERP,Hoàng Hữu Chi,0965464620,hn00215@example.test,"5 Hùng Vương, Phường 1, Tiền Giang",ADDR000486,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00216,HN_DEV_E00216,CRM,Phạm Khánh Chi,0947177996,hn00216@example.test,"139 Đường Hoàng Quốc Việt, Phường Vũ Ninh, Bac Ninh",ADDR000503,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00217,HN_DEV_E00217,BILL,Vũ Văn Trang,0951954437,hn00217@example.test,"26/1 ngõ 44 Đỗ quang, Trung Hòa, Hà Nội",ADDR002330,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00218,HN_DEV_E00218,CRM,Hoàng Gia Trang,0983587145,hn00218@example.test,"169 Đường Đại Mỗ, phường Tây Mỗ, thành phố Hà Nội",ADDR005445,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00219,HN_DEV_E00219,BILL,Đặng Hữu Hà,0972843126,hn00219@example.test,"75B Phố Đinh Tiên Hoàng, Tràng Tiền, Hà Nội",ADDR004093,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00220,HN_DEV_E00220,CRM,Vũ Đức Thảo,0936061146,hn00220@example.test,"39 Đường Nguyễn Thủ Tiệp, Phường Hạp Lĩnh, Bắc Ninh",ADDR002230,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00221,HN_DEV_E00221,BILL,Hoàng Thanh Bình,0906900814,hn00221@example.test,"69 Phố Lạc Trung, Vĩnh Tuy",ADDR000206,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00222,HN_DEV_E00222,ERP,Đặng Thanh Thảo,0971584123,hn00222@example.test,"25/8 & 25/8A Hẻm 25 Đường Xuân Thủy, Phường Thảo Điền, Hồ Chí Minh",ADDR005213,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00223,HN_DEV_E00223,BILL,Hoàng Hữu Mai,0958847560,hn00223@example.test,"4 Đường Trần Quốc Thảo, Phường 6",ADDR004685,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00224,HN_DEV_E00224,CRM,Phạm Thị Tú,0943361933,hn00224@example.test,"76 Đường Hưng Đạo Vương, Trấn Biên, Tỉnh Đồng Nai",ADDR002544,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00225,HN_DEV_E00225,CRM,Vũ Ngọc Mai,0970644576,hn00225@example.test,"5 Nguyễn Thị Rành, Phường 1, Tỉnh Long An",ADDR004590,SAME_NAME_SAME_ADDRESS,hard_negative,NEW_ADMIN
+HN_DEV_00226,HN_DEV_E00226,BILL,Lê Ngọc Hà,0968127089,hn00226@example.test,"8 Đường Phạm Hùng, Mai Dịch, Hà Nội",ADDR001875,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00227,HN_DEV_E00227,CRM,Phạm Hữu Ginng,0929216940,hn00227@example.test,"14 Phố Lê Lợi, Quang Trung",ADDR004021,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00228,HN_DEV_E00228,ERP,Võ Gie Thảo,0900601847,hn00228@example.test,"98B Nguyễn Đình Chiểu, P. Mũi Né, T. Lâm Đồng",ADDR005051,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00229,HN_DEV_E00229,BILL,Phạm Đức Phúc,0937460944,hn00229@example.test,"36 Đường Ngọc Hân Công Chúa, Phường Tiền Ninh Vệ, Bac Ninh",ADDR004261,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00230,HN_DEV_E00230,CRM,Hoàng Thị Bình,0946558887,hn00230@example.test,"34 Đường Minh Khai, Phường Đông Ngàn, Bac Ninh",ADDR000477,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00231,HN_DEV_E00231,CRM,Trần Thanh Trann,0902558849,hn00231@example.test,"115 Đường Ngô Gia Tự, Phường Vũ Ninh, Bac Ninh",ADDR000916,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00232,HN_DEV_E00232,BILL,Trần Quỳni Vy,0911350280,hn00232@example.test,"100 Nguyễn Trọng Hợp, Phường 4, Tiền Giang",ADDR004937,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00233,HN_DEV_E00233,CRM,Lê Đức Vy,0997039943,hn00233@example.test,"19 Phạm Đình Hổ, Phạm Đình Hổ, Hà Nội",ADDR004851,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00234,HN_DEV_E00234,CRM,Ngeyễn Đức Nam,0963707859,hn00234@example.test,"9 Phố Nguyễn Nhân Dư, Phường Phương Liễu, Bac Ninh",ADDR000161,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00235,HN_DEV_E00235,BILL,Lê Văh Bình,0956483015,hn00235@example.test,"908 Đường Quang Trung, Phường Phố Mới, Bắc Ninh",ADDR005477,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00236,HN_DEV_E00236,BILL,Vũ Ngọc Hà,0943841026,hn00236@example.test,"910 Đường Quang Trung, Phường Phố Mới, Bac Ninh",ADDR005396,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00237,HN_DEV_E00237,BILL,Nguyễn Thị Dũnn,0979310626,hn00237@example.test,"36 Đường Nguyễn Phong Sắc, Nghĩa Tân",ADDR001673,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00238,HN_DEV_E00238,ERP,Vũ Hữu Long,0985960510,hn00238@example.test,"71 Thạnh Xuân 33, Phường Thạnh Xuân",ADDR004659,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00239,HN_DEV_E00239,CRM,Piạm Văn Giang,0987732427,hn00239@example.test,"79/22 Âu Cơ, 14",ADDR003054,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00240,HN_DEV_E00240,ERP,Bai Thanh Nam,0998734299,hn00240@example.test,"212 Đường Nguyễn Văn Cừ, Phường Võ Cường, Bac Ninh",ADDR005053,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00241,HN_DEV_E00241,CRM,Phan Gii Bình,0933788259,hn00241@example.test,"10-12 Đường Trần Hưng Đạo, Phường Gia Bình, Bac Ninh",ADDR002993,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00242,HN_DEV_E00242,CRM,Vũ Đức Mai,0996990462,hn00242@example.test,"187 Đường Bà Chúa Kho, Phường Vũ Ninh, Bac Ninh",ADDR001835,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00243,HN_DEV_E00243,BILL,Trần Thị Phúa,0923632500,hn00243@example.test,"96 Phố Ô Chợ Dừa, Phường Ô Chợ Dừa",ADDR004761,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00244,HN_DEV_E00244,ERP,Lê Minh Ding,0930884079,hn00244@example.test,"111 Đường Cổ Bi, Cổ Bi, Hà Nội",ADDR005040,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00245,HN_DEV_E00245,CRM,Nguyễn Đứe Bình,0983560326,hn00245@example.test,"95 Đường Nguyễn Chí Thanh, Láng Hạ",ADDR000256,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00246,HN_DEV_E00246,BILL,Phạm Thu Lan,0974873502,hn00246@example.test,"172 - 180 Đường Nguyễn Văn Hưởng, Phường Thảo Điền",ADDR000631,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00247,HN_DEV_E00247,CRM,Bùi Khánh Giang,0964795476,hn00247@example.test,"46/17 Thạnh Lộc 15, Thạnh Lộc, Hồ Chí Minh",ADDR005248,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00248,HN_DEV_E00248,BILL,Hoàog Đức Long,0915259697,hn00248@example.test,"9 Thoại Ngọc Hầu, Cẩm Phô, Quảng Nam",ADDR004213,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00249,HN_DEV_E00249,CRM,Phạm Hữn Trang,0902536164,hn00249@example.test,"15 Đường Nguyễn Quốc Ích, Phường Phong Khê, Bac Ninh",ADDR001683,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00250,HN_DEV_E00250,ERP,Phan Minh Hà,0957249042,hn00250@example.test,"79 Đường Hồ Tùng Mậu, Mai Dịch, Hà Nội",ADDR004545,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00251,HN_DEV_E00251,CRM,Hoàng Quỳnh Phhc,0917306570,hn00251@example.test,"Lô NT1 Khu Đô Thị Mới Định Công, Định Công, Hà Nội",ADDR003867,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00252,HN_DEV_E00252,CRM,Phan Đức Phúa,0982329344,hn00252@example.test,"150 Tây Thạnh, Tây Thạnh, Hồ Chí Minh",ADDR003565,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00253,HN_DEV_E00253,CRM,Phạm Văt Tú,0989929247,hn00253@example.test,"2 Ngõ 320 Khương Đình, Hạ Đình, Hà Nội",ADDR003311,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00254,HN_DEV_E00254,BILL,Đặng Đec Giang,0938758065,hn00254@example.test,"711 Đường Nguyễn Thị Định, Cát Lái, Hồ Chí Minh",ADDR001220,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00255,HN_DEV_E00255,CRM,Đặng Đức Hà,0957713778,hn00255@example.test,"2 Dương Quang Đông, Phường 5, Hồ Chí Minh",ADDR001957,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00256,HN_DEV_E00256,BILL,Võ Vhn Tú,0912733008,hn00256@example.test,"331 Đường Ngô Gia Tự, Phường Kinh Bắc, Bac Ninh",ADDR004481,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00257,HN_DEV_E00257,BILL,Nguiễn Ngọc Thảo,0906850818,hn00257@example.test,"42 Đường Lê Quý Đôn, Phường Bình Thuận",ADDR005291,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00258,HN_DEV_E00258,BILL,Vũ Thị Bình,0905108404,hn00258@example.test,"774A Nguyễn Văn Tạo, Hiệp Phước, Hồ Chí Minh",ADDR003580,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00259,HN_DEV_E00259,ERP,Phạm Thi Dũng,0960922911,hn00259@example.test,"30 Đường Lý Thái Tổ, Phường Tiền Ninh Vệ, Bac Ninh",ADDR004236,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00260,HN_DEV_E00260,ERP,Võ Heu Mai,0929538628,hn00260@example.test,"39 Đường Nguyễn Thủ Tiệp, Phường Hạp Lĩnh, Bắc Ninh",ADDR002230,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00261,HN_DEV_E00261,ERP,Võ Quỳnh Vy,0901294878,hn00261@example.test,"11 Phố Lê Phụng Hiểu, Tràng Tiền, Hà Nội",ADDR003175,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00262,HN_DEV_E00262,ERP,Đặng Minh Ginng,0924496736,hn00262@example.test,"19 Phạm Đình Hổ, Phạm Đình Hổ, Hà Nội",ADDR004851,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00263,HN_DEV_E00263,ERP,Trần Quinh Giang,0981196108,hn00263@example.test,"89 Đường Trần Phú, Phường Đông Ngàn, Bac Ninh",ADDR005609,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00264,HN_DEV_E00264,BILL,Phan Ttị Vy,0999585823,hn00264@example.test,"172 Đường Ông Ích Khiêm, 5",ADDR000393,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00265,HN_DEV_E00265,ERP,Nguyễn Thị Moi,0937993751,hn00265@example.test,"128 Hồ Nghinh, Phước Mỹ",ADDR000508,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00266,HN_DEV_E00266,ERP,Võ Văn Bhnh,0940199358,hn00266@example.test,"24 Hẻm 79 đường số 4, Bình Hưng Hòa, Thành phố Hồ Chí Minh",ADDR004227,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00267,HN_DEV_E00267,CRM,Trần Gaa Trang,0975548129,hn00267@example.test,"198 Nguyễn Phan Vinh, Cẩm An, Quảng Nam",ADDR005013,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00268,HN_DEV_E00268,BILL,Nguyễn Mnnh Phúc,0954471156,hn00268@example.test,"66-68 Hai Bà Trưng, Tân An, Can Tho",ADDR002706,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00269,HN_DEV_E00269,CRM,Hoàng Ngọe Trang,0987659135,hn00269@example.test,"3 Đường Cầu Giấy, Láng Thượng, Hà Nội",ADDR003851,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00270,HN_DEV_E00270,BILL,Hoàng Quunh Trang,0949794214,hn00270@example.test,"225 Đường Lò Siêu, 8",ADDR002184,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00271,HN_DEV_E00271,CRM,Phtn Minh Bình,0909985555,hn00271@example.test,"76 Đường Nguyễn Trọng Thế, Hậu Nghĩa, Long An",ADDR000573,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00272,HN_DEV_E00272,CRM,Phạm Git Nam,0994629029,hn00272@example.test,"38 Thống Nhất, P. Đông Hòa",ADDR001230,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00273,HN_DEV_E00273,CRM,Trần Ngọc Leng,0951638132,hn00273@example.test,"1 Đường Ngô Sĩ Liên, Phường Kinh Bắc, Bac Ninh",ADDR000561,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00274,HN_DEV_E00274,ERP,Võ Thanh Mao,0988417612,hn00274@example.test,"468 Đường Âu Cơ, Phường Hồ, Bac Ninh",ADDR005414,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00275,HN_DEV_E00275,CRM,Phạm Khánh Hà,0966645408,hn00275@example.test,"k30/3 Hà Bổng, Phước Mỹ",ADDR000599,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00276,HN_DEV_E00276,CRM,Vũ Thanh Tú,0961317738,hn00276@example.test,"7 Đường Trần Hưng Đạo, Phường Gia Bình, Bac Ninh",ADDR000771,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00277,HN_DEV_E00277,CRM,Bùi Minn Bình,0998531409,hn00277@example.test,"12 Nguyen Du Street, Cẩm Phô, Quảng Nam",ADDR001379,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00278,HN_DEV_E00278,BILL,Vũ Minh Nah,0997660669,hn00278@example.test,"75B Phố Đinh Tiên Hoàng, Tràng Tiền, Hà Nội",ADDR004093,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00279,HN_DEV_E00279,BILL,Phạm Đứi Giang,0986358170,hn00279@example.test,"27 Phố Hoàng Tích Chù, Phường Tiền Ninh Vệ, Bac Ninh",ADDR000226,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00280,HN_DEV_E00280,ERP,Hoàng Thị Giano,0987064632,hn00280@example.test,"NA Đường T, Thị trấn Trâu Quỳ, Hà Nội",ADDR001816,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00281,HN_DEV_E00281,BILL,Hoàng Khánh Tú,0914773304,hn00281@example.test,"14b Đường Phạm Văn Chiêu, 13, Ho Chi Minh City",ADDR003217,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00282,HN_DEV_E00282,CRM,Lê Hữu Dũng,0981838519,hn00282@example.test,"80 Đường Nguyễn Đăng Đạo, Thị trấn Lim, Bac Ninh",ADDR001335,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00283,HN_DEV_E00283,BILL,Phan Hữa Lan,0923204881,hn00283@example.test,"4 Đường Lý Thái Tổ, Phường Kinh Bắc, Bac Ninh",ADDR001823,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00284,HN_DEV_E00284,BILL,Vũ Văh Dũng,0906232249,hn00284@example.test,"25 Đường Thiên Đức, Phường Kinh Bắc, Bac Ninh",ADDR004468,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00285,HN_DEV_E00285,ERP,Lê Ngọc An,0924505678,hn00285@example.test,"1 Phố Phó Đức Chính, Quang Trung",ADDR001740,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00286,HN_DEV_E00286,CRM,Hoàng Quỳnh Chh,0940308801,hn00286@example.test,"6 Đường Tương Giang, Phường Tương Giang, Bac Ninh",ADDR003225,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00287,HN_DEV_E00287,ERP,Võ Quỳnh Chi,0992461365,hn00287@example.test,"620 Hương Lộ 2, Bình Trị Đông",ADDR000983,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00288,HN_DEV_E00288,CRM,Lê Quỳnh Lun,0980475501,hn00288@example.test,"21a/2 Đặng Thái Thân, Phường 3, Lâm Đồng",ADDR002499,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00289,HN_DEV_E00289,BILL,Lê Quỳna Long,0900838804,hn00289@example.test,"1 Đường Đại Cồ Việt, Bách Khoa, Hà Nội",ADDR000681,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00290,HN_DEV_E00290,BILL,Hoàng Gta Mai,0968580265,hn00290@example.test,"322 Tôn Thất Hiệp, 12",ADDR003686,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00291,HN_DEV_E00291,ERP,Vũ Minh Lan,0955112192,hn00291@example.test,"TK24B/9 Đường Nguyễn Cảnh Chân, Cầu Kho",ADDR001858,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00292,HN_DEV_E00292,BILL,Nghyễn Đức Giang,0980949343,hn00292@example.test,"16D Phố Phùng Hưng, Hàng Mã",ADDR000440,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00293,HN_DEV_E00293,CRM,Đặng Vin Chi,0919257332,hn00293@example.test,"B8/29 Hưng Nhơn, Tân Kiên",ADDR001451,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00294,HN_DEV_E00294,CRM,Hoàng Toị Long,0979348996,hn00294@example.test,"10-12 Đường Trần Hưng Đạo, Phường Gia Bình, Bac Ninh",ADDR002993,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00295,HN_DEV_E00295,ERP,Đặng Gha An,0946614239,hn00295@example.test,"377 Cửa Đại, cẩm Châu, Quảng Nam",ADDR001508,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00296,HN_DEV_E00296,BILL,Hoong Đức Bình,0934754150,hn00296@example.test,"69 Phố Tam Lư 1, Phường Đồng Nguyên, Bac Ninh",ADDR004251,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00297,HN_DEV_E00297,CRM,Đặng Thị Giing,0932191596,hn00297@example.test,"100 Nguyễn Trọng Hợp, Phường 4, Tiền Giang",ADDR004937,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00298,HN_DEV_E00298,CRM,Phhn Minh Bình,0940074457,hn00298@example.test,"12 Phố Nguyễn An Ninh, Tương Mai",ADDR005227,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00299,HN_DEV_E00299,ERP,Poạm Thanh Lan,0929621519,hn00299@example.test,"24 Phố Vạn Hạnh, Phường Từ Sơn, Bac Ninh",ADDR005387,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
+HN_DEV_00300,HN_DEV_E00300,ERP,Lê Ngọc Chi,0973270561,hn00300@example.test,"6 Ngô Quyền, Vĩnh Ninh, Huế",ADDR005281,NAME_TYPO_OTHER_PERSON,hard_negative,NEW_ADMIN
